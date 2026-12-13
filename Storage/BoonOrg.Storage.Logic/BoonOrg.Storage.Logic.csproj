@@ -5,7 +5,7 @@
 		<AppDesignerFolder>Properties</AppDesignerFolder>
 		<RootNamespace>BoonOrg.Storage.Logic</RootNamespace>
 		<AssemblyName>BoonOrg.Storage.Logic</AssemblyName>
-		<TargetFrameworks>net8.0</TargetFrameworks>
+		<TargetFrameworks>net11.0</TargetFrameworks>
 	</PropertyGroup>
 	<PropertyGroup>
 		<Company>Roland Boon</Company>

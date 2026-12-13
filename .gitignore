@@ -4,6 +4,7 @@ Output/
 */bin/
 .DS_Store
 *.nupkg
+sixlabors.lic
 obj/
 bin/
 .vs/*

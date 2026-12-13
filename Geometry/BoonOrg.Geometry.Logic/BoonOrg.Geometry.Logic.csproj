@@ -5,7 +5,7 @@
 		<AppDesignerFolder>Properties</AppDesignerFolder>
 		<RootNamespace>BoonOrg.Geometry.Logic</RootNamespace>
 		<AssemblyName>BoonOrg.Geometry.Logic</AssemblyName>
-		<TargetFrameworks>net8.0</TargetFrameworks>
+		<TargetFrameworks>net11.0</TargetFrameworks>
 	</PropertyGroup>
 	<PropertyGroup>
 		<Company>Roland Boon</Company>

@@ -4,7 +4,7 @@
 		<OutputType>Library</OutputType>
 		<RootNamespace>BoonOrg.Surfaces.Domain</RootNamespace>
 		<AssemblyName>BoonOrg.Surfaces.Domain</AssemblyName>
-		<TargetFrameworks>net8.0</TargetFrameworks>
+		<TargetFrameworks>net11.0</TargetFrameworks>
 	</PropertyGroup>
 	<PropertyGroup>
 		<Company>Roland Boon</Company>

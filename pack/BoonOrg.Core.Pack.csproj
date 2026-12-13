@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <NuspecFile>BoonOrg.Core.nuspec</NuspecFile>
     <PackageId>BoonOrg.Core</PackageId>
     <Version>1.7.0</Version>
@@ -9,4 +9,8 @@
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <NuspecProperties>configuration=$(Configuration);platform=$(Platform);version=$(PackageVersion)</NuspecProperties>
   </PropertyGroup>
+  <Target Name="DeleteLocalPackage">
+    <Error Condition="'$(LocalPackagePath)' == ''" Text="The LocalPackagePath property must be specified." />
+    <Delete Files="$(LocalPackagePath)" />
+  </Target>
 </Project>

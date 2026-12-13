@@ -4,7 +4,7 @@
 		<OutputType>Library</OutputType>
 		<RootNamespace>BoonOrg.DrawingTools</RootNamespace>
 		<AssemblyName>BoonOrg.DrawingTools.Interfaces</AssemblyName>
-		<TargetFrameworks>net8.0</TargetFrameworks>
+		<TargetFrameworks>net11.0</TargetFrameworks>
 		<EnableWindowsTargeting>true</EnableWindowsTargeting>
 	</PropertyGroup>
 	<PropertyGroup>
