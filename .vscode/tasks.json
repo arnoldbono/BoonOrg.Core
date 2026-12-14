@@ -863,20 +863,16 @@
     },
     {
       "label": "build BoonOrg.Core",
-      "problemMatcher": [],
-      "dependsOn": [
-        "build Core.Actions",
-        "build Core.Commands",
-        "build Core.Functions",
-        "build Core.DrawingTools",
-        "build Core.Geometry",
-        "build Core.Identification",
-        "build Core.Registrations",
-        "build Core.Scripting",
-        "build Core.Storage",
-        "build Core.Surfaces",
-        "build Core.Units"
-      ]
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/pack/BoonOrg.Core.Build.slnx",
+        "-c", "Debug",
+        "-p:Platform=${input:platform}",
+        "-f:net11.0"
+      ],
+      "problemMatcher": "$msCompile"
     },
     {
       "label": "delete LocalPackage BoonOrg.Core",
@@ -910,11 +906,40 @@
       ]
     },
     {
-      "label": "build",
-      "dependsOn": [
-        "repack BoonOrg.Core"
-      ],
-      "problemMatcher": []
+        "label": "build",
+        "command": "dotnet",
+        "type": "process",
+        "args": [
+            "build",
+            "${workspaceFolder}/Geometry/BoonOrg.Geometry.UnitTests/BoonOrg.Geometry.UnitTests.csproj",
+            "/property:GenerateFullPaths=true",
+            "/consoleloggerparameters:NoSummary;ForceNoAlign"
+        ],
+        "problemMatcher": "$msCompile"
+    },
+    {
+        "label": "publish",
+        "command": "dotnet",
+        "type": "process",
+        "args": [
+            "publish",
+            "${workspaceFolder}/Geometry/BoonOrg.Geometry.UnitTests/BoonOrg.Geometry.UnitTests.csproj",
+            "/property:GenerateFullPaths=true",
+            "/consoleloggerparameters:NoSummary;ForceNoAlign"
+        ],
+        "problemMatcher": "$msCompile"
+    },
+    {
+        "label": "watch",
+        "command": "dotnet",
+        "type": "process",
+        "args": [
+            "watch",
+            "run",
+            "--project",
+            "${workspaceFolder}/Geometry/BoonOrg.Geometry.UnitTests/BoonOrg.Geometry.UnitTests.csproj"
+        ],
+        "problemMatcher": "$msCompile"
     }
   ]
 }

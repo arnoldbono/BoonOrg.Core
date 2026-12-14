@@ -1,0 +1,52 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="arm64" />
+    <ProjectType>
+      <Platform Solution="*|x64" Project="x64" />
+      <Platform Solution="*|arm64" Project="arm64" />
+    </ProjectType>
+  </Configurations>
+  <Project Path="../Actions/BoonOrg.Actions.Addin/BoonOrg.Actions.Addin.csproj" />
+  <Project Path="../Actions/BoonOrg.Actions.Domain/BoonOrg.Actions.Domain.csproj" />
+  <Project Path="../Actions/BoonOrg.Actions.Interfaces/BoonOrg.Actions.Interfaces.csproj" />
+  <Project Path="../Commands/BoonOrg.Commands.Addin/BoonOrg.Commands.Addin.csproj" />
+  <Project Path="../Commands/BoonOrg.Commands.Domain/BoonOrg.Commands.Domain.csproj" />
+  <Project Path="../Commands/BoonOrg.Commands.Interfaces/BoonOrg.Commands.Interfaces.csproj" />
+  <Project Path="../DrawingTools/BoonOrg.DrawingTools.Addin/BoonOrg.DrawingTools.Addin.csproj" />
+  <Project Path="../DrawingTools/BoonOrg.DrawingTools.Domain/BoonOrg.DrawingTools.Domain.csproj" />
+  <Project Path="../DrawingTools/BoonOrg.DrawingTools.Interfaces/BoonOrg.DrawingTools.Interfaces.csproj" />
+  <Project Path="../DrawingTools/BoonOrg.DrawingTools.Logic/BoonOrg.DrawingTools.Logic.csproj" />
+  <Project Path="../Functions/BoonOrg.Functions.Addin/BoonOrg.Functions.Addin.csproj" />
+  <Project Path="../Functions/BoonOrg.Functions.Domain/BoonOrg.Functions.Domain.csproj" />
+  <Project Path="../Functions/BoonOrg.Functions.Interfaces/BoonOrg.Functions.Interfaces.csproj" />
+  <Project Path="../Functions/BoonOrg.Functions.Logic/BoonOrg.Functions.Logic.csproj" />
+  <Project Path="../Geometry/BoonOrg.Geometry.Addin/BoonOrg.Geometry.Addin.csproj" />
+  <Project Path="../Geometry/BoonOrg.Geometry.Domain/BoonOrg.Geometry.Domain.csproj" />
+  <Project Path="../Geometry/BoonOrg.Geometry.Interfaces/BoonOrg.Geometry.Interfaces.csproj" />
+  <Project Path="../Geometry/BoonOrg.Geometry.Logic.Tests/BoonOrg.Geometry.Logic.Tests.csproj" />
+  <Project Path="../Geometry/BoonOrg.Geometry.Logic/BoonOrg.Geometry.Logic.csproj" />
+  <Project Path="../Geometry/BoonOrg.Geometry.Storage/BoonOrg.Geometry.Storage.csproj" />
+  <Project Path="../Geometry/BoonOrg.Geometry.TestData/BoonOrg.Geometry.TestData.csproj" />
+  <Project Path="../Geometry/BoonOrg.Geometry.UnitTests/BoonOrg.Geometry.UnitTests.csproj" />
+  <Project Path="../Identification/BoonOrg.Identification.Addin/BoonOrg.Identification.Addin.csproj" />
+  <Project Path="../Identification/BoonOrg.Identification.Domain/BoonOrg.Identification.Domain.csproj" />
+  <Project Path="../Identification/BoonOrg.Identification.Interfaces/BoonOrg.Identification.Interfaces.csproj" />
+  <Project Path="../Registrations/BoonOrg.Registrations.Domain/BoonOrg.Registrations.Domain.csproj" />
+  <Project Path="../Registrations/BoonOrg.Registrations.Interfaces/BoonOrg.Registrations.Interfaces.csproj" />
+  <Project Path="../Scripting/BoonOrg.Scripting.Addin/BoonOrg.Scripting.Addin.csproj" />
+  <Project Path="../Scripting/BoonOrg.Scripting.Domain/BoonOrg.Scripting.Domain.csproj" />
+  <Project Path="../Scripting/BoonOrg.Scripting.Interfaces/BoonOrg.Scripting.Interfaces.csproj" />
+  <Project Path="../Storage/BoonOrg.Storage.Addin/BoonOrg.Storage.Addin.csproj" />
+  <Project Path="../Storage/BoonOrg.Storage.Domain/BoonOrg.Storage.Domain.csproj" />
+  <Project Path="../Storage/BoonOrg.Storage.Interfaces/BoonOrg.Storage.Interfaces.csproj" />
+  <Project Path="../Storage/BoonOrg.Storage.Logic/BoonOrg.Storage.Logic.csproj" />
+  <Project Path="../Surfaces/BoonOrg.Surfaces.Addin/BoonOrg.Surfaces.Addin.csproj" />
+  <Project Path="../Surfaces/BoonOrg.Surfaces.Domain/BoonOrg.Surfaces.Domain.csproj" />
+  <Project Path="../Surfaces/BoonOrg.Surfaces.Interfaces/BoonOrg.Surfaces.Interfaces.csproj" />
+  <Project Path="../Surfaces/BoonOrg.Surfaces.Logic/BoonOrg.Surfaces.Logic.csproj" />
+  <Project Path="../Surfaces/BoonOrg.Surfaces.Persistence/BoonOrg.Surfaces.Persistence.csproj" />
+  <Project Path="../Units/BoonOrg.Units.Addin/BoonOrg.Units.Addin.csproj" />
+  <Project Path="../Units/BoonOrg.Units.Domain/BoonOrg.Units.Domain.csproj" />
+  <Project Path="../Units/BoonOrg.Units.Interfaces/BoonOrg.Units.Interfaces.csproj" />
+</Solution>
