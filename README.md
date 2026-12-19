@@ -12,6 +12,13 @@ New-Item -ItemType Directory -Force -Path "C:\Development\BoonOrg\LocalPackages"
 dotnet nuget add source "C:\Development\BoonOrg\LocalPackages" --name "LocalPackages" --configfile "$env:APPDATA\NuGet\NuGet.Config"
 ```
 
+On macOS, use Terminal:
+
+```sh
+mkdir -p "$HOME/Development/BoonOrg/LocalPackages"
+dotnet nuget add source "$HOME/Development/BoonOrg/LocalPackages" --name "LocalPackages" --configfile "$HOME/.nuget/NuGet/NuGet.Config"
+```
+
 Adjust the path if your repositories are elsewhere. Check existing sources with
 `dotnet nuget list source` first; if this directory is already registered, do
 not add it again.
