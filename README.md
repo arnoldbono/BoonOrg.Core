@@ -2,6 +2,16 @@
 
 BoonOrg.Core is the meta package for BoonOrg based applications.
 
+It provides shared interfaces and components for:
+
+- Geometry and surfaces, including shapes, meshes, grids, and geometric operations.
+- Drawing and visualization, including views, rendering, colors, and textures.
+- Commands, add-in actions, function calls, and scripting.
+- Document storage, object identification, and service registration.
+- Units, unit systems, and values with units.
+
+BoonOrg.Core is dependent on .NET 11 SDK. Pretty sure you can built it using .NET 8 if you change the global.json file.
+
 ## Local NuGet package source
 
 On Windows, create the local package directory and register it in the current
@@ -40,3 +50,17 @@ building the net11.0 projects, and register the local package source above.
 The package is written to `BoonOrg\LocalPackages\BoonOrg.Bfcs.1.7.0.nupkg`.
 The repack tasks delete existing local packages of the same version before
 recreating them. Both tasks build Debug packages.
+
+## NuGet issues.
+
+On my old Windows 10 PC, I ran into the following issue.
+
+`dotnet restore .\pack\BoonOrg.Core.Build.slnx`
+
+C:\Development\BoonOrg.Core\Surfaces\BoonOrg.Surfaces.Addin\BoonOrg.Surfaces.Addin.csproj : error NU1301: The local source 'C:\Program Files (x86)\Microsoft SDKs\NuGetPackages\' doesn't exist.
+
+The repository's `NuGet.Config` disables the inherited **Microsoft Visual Studio
+Offline Packages** source, whose directory may not exist. This applies only to
+this repository and leaves other configured sources, including the local package
+source above, unchanged. Run `dotnet nuget list source` from the repository to
+check the effective sources, then retry the restore.
