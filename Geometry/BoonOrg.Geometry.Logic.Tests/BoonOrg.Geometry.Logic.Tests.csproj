@@ -12,7 +12,7 @@
 	</PropertyGroup>
 	<PropertyGroup>
 		<Company>Roland Boon</Company>
-		<Copyright>Copyright © 2022</Copyright>
+		<Copyright>Copyright © 2026</Copyright>
 		<Description>Test for geometry logic.</Description>
 		<PackageProjectUrl>https://boonorg.com</PackageProjectUrl>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
@@ -30,10 +30,16 @@
 		</PackageReference>
 	</ItemGroup>
 	<ItemGroup>
+		<ProjectReference Include="..\..\Actions\BoonOrg.Actions.Addin\BoonOrg.Actions.Addin.csproj" />
+		<ProjectReference Include="..\..\Commands\BoonOrg.Commands.Addin\BoonOrg.Commands.Addin.csproj" />
+		<ProjectReference Include="..\..\Functions\BoonOrg.Functions.Addin\BoonOrg.Functions.Addin.csproj" />
+		<ProjectReference Include="..\..\Identification\BoonOrg.Identification.Addin\BoonOrg.Identification.Addin.csproj" />
 		<ProjectReference Include="..\..\Identification\BoonOrg.Identification.Domain\BoonOrg.Identification.Domain.csproj" />
 		<ProjectReference Include="..\..\Identification\BoonOrg.Identification.Interfaces\BoonOrg.Identification.Interfaces.csproj" />
 		<ProjectReference Include="..\..\Registrations\BoonOrg.Registrations.Domain\BoonOrg.Registrations.Domain.csproj" />
 		<ProjectReference Include="..\..\Registrations\BoonOrg.Registrations.Interfaces\BoonOrg.Registrations.Interfaces.csproj" />
+		<ProjectReference Include="..\..\Scripting\BoonOrg.Scripting.Addin\BoonOrg.Scripting.Addin.csproj" />
+		<ProjectReference Include="..\..\Storage\BoonOrg.Storage.Addin\BoonOrg.Storage.Addin.csproj" />
 	</ItemGroup>
 	<ItemGroup>
 		<ProjectReference Include="..\BoonOrg.Geometry.Addin\BoonOrg.Geometry.Addin.csproj" />

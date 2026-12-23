@@ -3,7 +3,7 @@
     <TargetFramework>net11.0</TargetFramework>
     <NuspecFile>BoonOrg.Core.nuspec</NuspecFile>
     <PackageId>BoonOrg.Core</PackageId>
-    <Version>1.7.0</Version>
+    <Version>1.8.0</Version>
     <Authors>Roland Boon</Authors>
     <Description>Packaging project for BoonOrg.Core using a nuspec file.</Description>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>

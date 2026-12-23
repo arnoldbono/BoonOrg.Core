@@ -1,4 +1,4 @@
-﻿// (c) 2017, 2018, 2019, 2023 Roland Boon
+﻿// (c) 2017, 2018, 2019, 2023, 2026 Roland Boon
 
 using System;
 
@@ -65,6 +65,7 @@ namespace BoonOrg.Geometry.Domain
             registrar.RegisterType<Axes, IAxes>();
             registrar.RegisterType<LayerGrid, ILayerGrid>();
             registrar.RegisterType<Trimesh, ITrimesh>();
+            registrar.RegisterType<TrimeshCollections, ITrimeshCollections>();
             registrar.RegisterType<TriangleContainer, ITriangleContainer>();
             registrar.RegisterType<Point, IPoint>();
             registrar.RegisterType<Polyline, IPolyline>();

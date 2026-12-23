@@ -12,6 +12,19 @@ It provides shared interfaces and components for:
 
 BoonOrg.Core is dependent on .NET 11 SDK. Pretty sure you can built it using .NET 8 if you change the global.json file.
 
+## Mesh collections in scripts
+
+`call: AddTrimeshCollection(name = "Horn Collection", trimesh = [mesh1, mesh2, meshs1]);`
+creates or replaces a named collection in the active document. Mesh names must
+refer to existing triangle meshes; a named material must exist in the script
+container. Names containing spaces may be quoted. Commas within names are not
+supported. A mesh without a material is included with a null material.
+
+Clients can retrieve `ITrimeshCollections` from the document, look up a collection
+with `Get(name)`, and enumerate its `Items` for the original mesh and material references. Collections
+remain available after script variables are cleared, but are not saved to
+document files.
+
 ## Local NuGet package source
 
 On Windows, create the local package directory and register it in the current
@@ -47,7 +60,7 @@ building the net11.0 projects, and register the local package source above.
    **repack BoonOrg.Bfcs**, selecting the same platform. The task builds its
    BFCS projects and repacks the Mapack dependency before packing BFCS.
 
-The package is written to `BoonOrg\LocalPackages\BoonOrg.Bfcs.1.7.0.nupkg`.
+The package is written to `BoonOrg\LocalPackages\BoonOrg.Bfcs.x.y.z.nupkg`.
 The repack tasks delete existing local packages of the same version before
 recreating them. Both tasks build Debug packages.
 

@@ -883,7 +883,7 @@
        "msbuild",
        "${workspaceFolder}/pack/BoonOrg.Core.Pack.csproj",
        "-target:DeleteLocalPackage",
-       "-property:LocalPackagePath=${workspaceFolder}/../BoonOrg/LocalPackages/BoonOrg.Core.1.7.0.nupkg"
+       "-property:LocalPackagePath=${workspaceFolder}/../BoonOrg/LocalPackages/BoonOrg.Core.1.8.0.nupkg"
       ]
     },
     {
@@ -895,7 +895,7 @@
         "${workspaceFolder}/pack/BoonOrg.Core.Pack.csproj",
         "-c", "Debug",
         "-p:Platform=${input:platform}",
-        "-p:PackageVersion=1.7.0",
+        "-p:PackageVersion=1.8.0",
         "-o", "${workspaceFolder}/../BoonOrg/LocalPackages"
       ],
       "problemMatcher": "$msCompile",

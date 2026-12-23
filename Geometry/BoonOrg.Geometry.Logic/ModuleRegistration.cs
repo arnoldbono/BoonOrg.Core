@@ -1,4 +1,4 @@
-﻿// (c) 2017, 2018, 2019, 2023 Roland Boon
+﻿// (c) 2017, 2018, 2019, 2023, 2026 Roland Boon
 
 using System;
 
@@ -60,6 +60,7 @@ namespace BoonOrg.Geometry.Logic
 
             registrar.RegisterType<OperationExportTrimesh>();
             registrar.RegisterType<OperationExportTrimeshes>();
+            registrar.RegisterType<OperationAddTrimeshCollection>();
 
             registrar.RegisterType<VectorMapping, IIdentifiableMapping<IVector>>();
             registrar.RegisterType<PointMapping, IIdentifiableMapping<IPoint>>();
@@ -69,6 +70,7 @@ namespace BoonOrg.Geometry.Logic
         {
             registrar.Add<OperationExportTrimesh>(@"ExportTrimesh");
             registrar.Add<OperationExportTrimeshes>(@"ExportTrimeshes");
+            registrar.Add<OperationAddTrimeshCollection>(@"AddTrimeshCollection");
         }
 
         public static void CommandHandlerRegistration(ICommandHandlerRegistrar commandRegistrar)

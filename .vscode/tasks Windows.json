@@ -916,7 +916,7 @@
         "msbuild",
         "${workspaceFolder}/pack/BoonOrg.Core.Pack.csproj",
         "-target:DeleteLocalPackage",
-        "-property:LocalPackagePath=${workspaceFolder}/../BoonOrg/LocalPackages/BoonOrg.Core.1.7.0.nupkg"
+        "-property:LocalPackagePath=${workspaceFolder}/../BoonOrg/LocalPackages/BoonOrg.Core.1.8.0.nupkg"
       ]
     }, 
     {
@@ -925,7 +925,7 @@
       "type": "process",
       "args": [
         "pack",
-        "${workspaceFolder}/BoonOrg.Core.Pack.csproj",
+        "${workspaceFolder}/pack/BoonOrg.Core.Pack.csproj",
         "-c",
         "Debug",
         "-p:Platform=x64",
